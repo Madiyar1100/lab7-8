@@ -1,0 +1,1 @@
+{"name":"lab7-8-mongodb","version":"1.0.0","private":true,"scripts":{"start":"node server.js","native":"node native.js"},"dependencies":{"dotenv":"^16.4.5","express":"^4.21.2","mongodb":"^6.16.0","mongoose":"^8.15.1"}}

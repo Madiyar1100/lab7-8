@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS lab78_university_mysql CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE lab78_university_mysql;
+CREATE TABLE IF NOT EXISTS students (
+ id INT AUTO_INCREMENT PRIMARY KEY,
+ name VARCHAR(80) NOT NULL,
+ email VARCHAR(150) NOT NULL UNIQUE,
+ age INT NOT NULL,
+ CONSTRAINT chk_student_age CHECK (age BETWEEN 16 AND 100)
+);
+SELECT * FROM students;
